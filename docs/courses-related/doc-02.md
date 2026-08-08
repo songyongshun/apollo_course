@@ -151,7 +151,12 @@
    modules/dreamview_plus/backend/libapollo_dreamview_plus_backend.so:lib/modules/dreamview_plus/backend/libapollo_dreamview_plus_backend.so
    ```
 
-
 ### 什么情况下这个 .so 才是"现场编译"？
 
 只有在 `build -p modules/dreamview_plus`（且工作区存在 dreamview_plus 源码、`import_type="src"`）时，bazel 才会用源码现场编译 `libapollo_dreamview_plus_backend.so` 并覆盖安装。
+
+## 更多介绍:
+  - [工程框架升级之包管理2.0整体解读](https://apollo.baidu.com/community/article/1199)
+    - 这里讲的包管理就是cyberfile.xml：cyberfile.xml在编译前运行，负责检查环境、从云端下载正确的二进制依赖包并解压到本地。一旦依赖齐备，它就把接力棒交给 Bazel，由 BUILD 文件负责本地那几行源码的编译。
+    - Apollo将基础模块（如 Cyber RT、Localization）提前编译成二进制发布包（类似 Ubuntu 的 .deb 包）。Bazel 无法天然管理“预编译二进制包”。
+    - 如果没有 cyberfile.xml，则必须本地下载Apollo 几G的全部源码才能开始编译。

@@ -35,7 +35,15 @@ export default defineConfig({
             { text: 'Chapter 02: buildtool: core', link: '/courses-related/doc-02' },
             { text: 'Chapter 03: buildtool: module', link: '/courses-related/doc-03' },
             { text: 'Chapter 04: bazel', link: '/courses-related/doc-04' },
-            { text: 'Chapter 05: dreamview++', link: '/courses-related/doc-05' }
+            { text: 'Chapter 05: dreamview++启动', link: '/courses-related/doc-05' },
+            { text: 'Chapter 06: dreamview++技术架构', link: '/courses-related/doc-06' },
+            { text: 'Chapter 07: export_sim_data.py', link: '/courses-related/doc-07' },
+            { text: 'Chapter 08: map', link: '/courses-related/doc-08' },
+            { text: 'Chapter 09: hmi_cli tool', link: '/courses-related/doc-09' },
+            { text: 'Chapter 10: studio_connector', link: '/courses-related/doc-10' },
+            { text: 'Chapter 11: 无实车纯仿真', link: '/courses-related/doc-11' },
+            { text: 'Chapter 12: monitor bug分析', link: '/courses-related/doc-12' },
+            { text: 'Chapter 13: agent_server进程分析', link: '/courses-related/doc-13' }
           ]
         }
       ],

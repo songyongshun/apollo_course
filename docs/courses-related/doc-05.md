@@ -1,6 +1,9 @@
-# dreamview ++
+# dreamview plus启动
 可以通过`aem bootstrap start --plus`启动Dreamview++，然后在浏览器中访问`http://localhost:8888`即可。
 
+- 该模块启动两个进程, cyber_launch进程，拉起dreamview_plus模块。其中dreamview_plus是可执行程序，再启动导入conf的配置文件。
+
+- monitor模块也会被启动，monitor模块是监控模块，监控dreamview_plus的运行状态，同样有两个进程，一个是cyber_launch进程，拉起monitor模块，另一个是monitor可执行程序。
 
 # `aem bootstrap start --plus` 分析
 
